@@ -1,4 +1,4 @@
-#**Turing Tweets**
+# **Turing Tweets**
 
 **Project Summary:**
 We will parse in all the tweets from a specific user and use NLP to generate a new, fake tweet. The tweet will then be displayed alongside a real tweet on a web page, and the user will be prompted to choose which one they believe is real. Once they make a selection, the correct answer and the incorrect answer are appropriately highlighted.
